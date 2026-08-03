@@ -1,0 +1,6 @@
+{
+  "name": "Aplikasi Manajemen Karyawan",
+  "description": "Sistem Manajemen Karyawan Berbasis Web Full-Stack dengan Absensi GPS & Selfie, Pengajuan Izin/Cuti/Lembur, Payroll, Dokumen, Laporan, dan Role Multi-Level.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

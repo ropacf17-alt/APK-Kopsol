@@ -1,0 +1,638 @@
+{
+  "departments": [
+    {
+      "id": "dept-1",
+      "name": "Teknologi Informasi (IT)",
+      "code": "IT",
+      "description": "Pengembangan sistem & infrastruktur",
+      "managerId": "user-mgr-1"
+    },
+    {
+      "id": "dept-2",
+      "name": "Human Resource (HR)",
+      "code": "HR",
+      "description": "Pengelolaan SDM & kepegawaian",
+      "managerId": "user-hr-1"
+    },
+    {
+      "id": "dept-3",
+      "name": "Keuangan & Akuntansi",
+      "code": "FIN",
+      "description": "Keuangan & penggajian",
+      "managerId": "user-mgr-2"
+    },
+    {
+      "id": "dept-4",
+      "name": "Operasional & Logistik",
+      "code": "OPS",
+      "description": "Operasional harian & proyek",
+      "managerId": "user-mgr-3"
+    },
+    {
+      "id": "dept-5",
+      "name": "Pemasaran & Penjualan",
+      "code": "MKT",
+      "description": "Marketing & sales",
+      "managerId": "user-mgr-4"
+    }
+  ],
+  "positions": [
+    {
+      "id": "pos-1",
+      "name": "Super Admin",
+      "departmentId": "dept-1",
+      "baseSalary": 18000000,
+      "level": "Executive"
+    },
+    {
+      "id": "pos-2",
+      "name": "HR Manager",
+      "departmentId": "dept-2",
+      "baseSalary": 12000000,
+      "level": "Manager"
+    },
+    {
+      "id": "pos-3",
+      "name": "IT Manager",
+      "departmentId": "dept-1",
+      "baseSalary": 14000000,
+      "level": "Manager"
+    },
+    {
+      "id": "pos-4",
+      "name": "Senior Software Engineer",
+      "departmentId": "dept-1",
+      "baseSalary": 10500000,
+      "level": "Senior"
+    },
+    {
+      "id": "pos-5",
+      "name": "Software Engineer",
+      "departmentId": "dept-1",
+      "baseSalary": 7500000,
+      "level": "Staff"
+    },
+    {
+      "id": "pos-6",
+      "name": "HR Specialist",
+      "departmentId": "dept-2",
+      "baseSalary": 6500000,
+      "level": "Staff"
+    },
+    {
+      "id": "pos-7",
+      "name": "Finance Staff",
+      "departmentId": "dept-3",
+      "baseSalary": 6000000,
+      "level": "Staff"
+    },
+    {
+      "id": "pos-8",
+      "name": "Ops Supervisor",
+      "departmentId": "dept-4",
+      "baseSalary": 8000000,
+      "level": "Supervisor"
+    },
+    {
+      "id": "pos-9",
+      "name": "Marketing Staff",
+      "departmentId": "dept-5",
+      "baseSalary": 5800000,
+      "level": "Staff"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc-1",
+      "name": "Kantor Pusat Jakarta",
+      "address": "Jl. Jend. Sudirman No. 45, Jakarta Selatan",
+      "latitude": -6.2088,
+      "longitude": 106.8456,
+      "radiusMeters": 200,
+      "isDefault": true
+    },
+    {
+      "id": "loc-2",
+      "name": "Cabang Bandung",
+      "address": "Jl. Asia Afrika No. 12, Bandung",
+      "latitude": -6.9175,
+      "longitude": 107.6191,
+      "radiusMeters": 150,
+      "isDefault": false
+    },
+    {
+      "id": "loc-3",
+      "name": "Cabang Surabaya",
+      "address": "Jl. Pemuda No. 88, Surabaya",
+      "latitude": -7.2575,
+      "longitude": 112.7521,
+      "radiusMeters": 150,
+      "isDefault": false
+    }
+  ],
+  "shifts": [
+    {
+      "id": "shift-1",
+      "name": "Shift Pagi Standard",
+      "startTime": "08:00",
+      "endTime": "17:00",
+      "breakMinutes": 60,
+      "isNightShift": false,
+      "isFlexible": false
+    },
+    {
+      "id": "shift-2",
+      "name": "Shift Siang",
+      "startTime": "13:00",
+      "endTime": "21:00",
+      "breakMinutes": 60,
+      "isNightShift": false,
+      "isFlexible": false
+    },
+    {
+      "id": "shift-3",
+      "name": "Shift Malam",
+      "startTime": "21:00",
+      "endTime": "06:00",
+      "breakMinutes": 60,
+      "isNightShift": true,
+      "isFlexible": false
+    },
+    {
+      "id": "shift-4",
+      "name": "Shift Fleksibel",
+      "startTime": "09:00",
+      "endTime": "18:00",
+      "breakMinutes": 60,
+      "isNightShift": false,
+      "isFlexible": true
+    }
+  ],
+  "users": [
+    {
+      "id": "user-admin-1",
+      "employeeId": "EMP-000",
+      "name": "Super Administrator",
+      "email": "admin@company.com",
+      "username": "superadmin",
+      "password": "password123",
+      "role": "SUPER_ADMIN",
+      "departmentId": "dept-1",
+      "positionId": "pos-1",
+      "phone": "081234567890",
+      "address": "Jakarta Selatan",
+      "gender": "Laki-laki",
+      "birthPlace": "Jakarta",
+      "birthDate": "1988-05-12",
+      "joinDate": "2020-01-01",
+      "status": "Aktif",
+      "bankAccount": "1234567890",
+      "bankName": "BCA",
+      "emergencyContact": "0811223344 (Istri)",
+      "is2FAEnabled": false,
+      "leaveQuota": 12,
+      "leaveUsed": 2
+    },
+    {
+      "id": "user-hr-1",
+      "employeeId": "EMP-001",
+      "name": "Sarah Wijaya",
+      "email": "hr@company.com",
+      "username": "sarah.hr",
+      "password": "password123",
+      "role": "HR",
+      "departmentId": "dept-2",
+      "positionId": "pos-2",
+      "phone": "081298765432",
+      "address": "Jakarta Barat",
+      "gender": "Perempuan",
+      "birthPlace": "Bandung",
+      "birthDate": "1992-08-20",
+      "joinDate": "2021-03-15",
+      "status": "Aktif",
+      "bankAccount": "0987654321",
+      "bankName": "Mandiri",
+      "emergencyContact": "0812334455 (Suami)",
+      "is2FAEnabled": true,
+      "leaveQuota": 12,
+      "leaveUsed": 1
+    },
+    {
+      "id": "user-mgr-1",
+      "employeeId": "EMP-002",
+      "name": "Budi Santoso",
+      "email": "budi.manager@company.com",
+      "username": "budi.mgr",
+      "password": "password123",
+      "role": "MANAGER",
+      "departmentId": "dept-1",
+      "positionId": "pos-3",
+      "phone": "081311223344",
+      "address": "Tangerang",
+      "gender": "Laki-laki",
+      "birthPlace": "Surabaya",
+      "birthDate": "1985-11-04",
+      "joinDate": "2019-06-01",
+      "status": "Aktif",
+      "bankAccount": "1122334455",
+      "bankName": "BCA",
+      "emergencyContact": "0813998877 (Istri)",
+      "is2FAEnabled": false,
+      "leaveQuota": 12,
+      "leaveUsed": 3
+    },
+    {
+      "id": "user-emp-1",
+      "employeeId": "EMP-003",
+      "name": "Ahmad Rizki",
+      "email": "ahmad.rizki@company.com",
+      "username": "ahmad",
+      "password": "password123",
+      "role": "KARYAWAN",
+      "departmentId": "dept-1",
+      "positionId": "pos-4",
+      "managerId": "user-mgr-1",
+      "phone": "081455667788",
+      "address": "Jakarta Timur",
+      "gender": "Laki-laki",
+      "birthPlace": "Bogor",
+      "birthDate": "1995-02-14",
+      "joinDate": "2022-01-10",
+      "status": "Aktif",
+      "bankAccount": "5566778899",
+      "bankName": "BRI",
+      "emergencyContact": "0814112233 (Ayah)",
+      "is2FAEnabled": false,
+      "leaveQuota": 12,
+      "leaveUsed": 4
+    },
+    {
+      "id": "user-emp-2",
+      "employeeId": "EMP-004",
+      "name": "Dewi Lestari",
+      "email": "dewi.lestari@company.com",
+      "username": "dewi",
+      "password": "password123",
+      "role": "KARYAWAN",
+      "departmentId": "dept-1",
+      "positionId": "pos-5",
+      "managerId": "user-mgr-1",
+      "phone": "081566778899",
+      "address": "Bekasi",
+      "gender": "Perempuan",
+      "birthPlace": "Yogyakarta",
+      "birthDate": "1997-09-09",
+      "joinDate": "2022-08-01",
+      "status": "Aktif",
+      "bankAccount": "6677889900",
+      "bankName": "BNI",
+      "emergencyContact": "0815443322 (Ibu)",
+      "is2FAEnabled": false,
+      "leaveQuota": 12,
+      "leaveUsed": 0
+    },
+    {
+      "id": "user-emp-3",
+      "employeeId": "EMP-005",
+      "name": "Eko Prasetyo",
+      "email": "eko.prasetyo@company.com",
+      "username": "eko",
+      "password": "password123",
+      "role": "KARYAWAN",
+      "departmentId": "dept-2",
+      "positionId": "pos-6",
+      "managerId": "user-hr-1",
+      "phone": "081677889900",
+      "address": "Depok",
+      "gender": "Laki-laki",
+      "birthPlace": "Semarang",
+      "birthDate": "1996-04-18",
+      "joinDate": "2023-02-15",
+      "status": "Aktif",
+      "bankAccount": "7788990011",
+      "bankName": "CIMB Niaga",
+      "emergencyContact": "0816887766 (Kakak)",
+      "is2FAEnabled": false,
+      "leaveQuota": 12,
+      "leaveUsed": 2
+    },
+    {
+      "id": "user-emp-4",
+      "employeeId": "EMP-006",
+      "name": "Fitri Handayani",
+      "email": "fitri.h@company.com",
+      "username": "fitri",
+      "password": "password123",
+      "role": "KARYAWAN",
+      "departmentId": "dept-3",
+      "positionId": "pos-7",
+      "managerId": "user-admin-1",
+      "phone": "081788990011",
+      "address": "Jakarta Utara",
+      "gender": "Perempuan",
+      "birthPlace": "Malang",
+      "birthDate": "1998-12-25",
+      "joinDate": "2023-05-01",
+      "status": "Aktif",
+      "bankAccount": "8899001122",
+      "bankName": "BCA",
+      "emergencyContact": "0817998877 (Suami)",
+      "is2FAEnabled": false,
+      "leaveQuota": 12,
+      "leaveUsed": 1
+    },
+    {
+      "id": "user-emp-5",
+      "employeeId": "EMP-007",
+      "name": "Gita Gutawa",
+      "email": "gita.g@company.com",
+      "username": "gita",
+      "password": "password123",
+      "role": "KARYAWAN",
+      "departmentId": "dept-5",
+      "positionId": "pos-9",
+      "managerId": "user-admin-1",
+      "phone": "081899001122",
+      "address": "Jakarta Selatan",
+      "gender": "Perempuan",
+      "birthPlace": "Jakarta",
+      "birthDate": "1999-07-11",
+      "joinDate": "2023-09-01",
+      "status": "Aktif",
+      "bankAccount": "9900112233",
+      "bankName": "Mandiri",
+      "emergencyContact": "0818112233 (Ayah)",
+      "is2FAEnabled": false,
+      "leaveQuota": 12,
+      "leaveUsed": 0
+    }
+  ],
+  "attendance": [
+    {
+      "id": "att-1",
+      "employeeId": "EMP-003",
+      "date": "2026-08-03",
+      "clockInTime": "07:52:10",
+      "clockInLatitude": -6.2088,
+      "clockInLongitude": 106.8456,
+      "clockInAddress": "Jl. Jend. Sudirman No. 45, Jakarta Pusat",
+      "clockInStatus": "Tepat Waktu",
+      "clockInPhoto": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80",
+      "clockInIp": "180.252.12.34",
+      "clockInDevice": "Chrome (Android 14)",
+      "status": "Hadir",
+      "locationId": "loc-1"
+    },
+    {
+      "id": "att-2",
+      "employeeId": "EMP-004",
+      "date": "2026-08-03",
+      "clockInTime": "08:18:45",
+      "clockInLatitude": -6.2089,
+      "clockInLongitude": 106.8458,
+      "clockInAddress": "Jl. Jend. Sudirman No. 45, Jakarta Pusat",
+      "clockInStatus": "Terlambat",
+      "clockInPhoto": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80",
+      "clockInIp": "180.252.12.88",
+      "clockInDevice": "Safari (iOS 17)",
+      "lateMinutes": 18,
+      "status": "Terlambat",
+      "locationId": "loc-1"
+    },
+    {
+      "id": "att-3",
+      "employeeId": "EMP-001",
+      "date": "2026-08-03",
+      "clockInTime": "07:45:00",
+      "clockInLatitude": -6.2087,
+      "clockInLongitude": 106.8455,
+      "clockInAddress": "Kantor Pusat Jakarta",
+      "clockInStatus": "Tepat Waktu",
+      "status": "Hadir",
+      "locationId": "loc-1"
+    }
+  ],
+  "leaveRequests": [
+    {
+      "id": "leave-1",
+      "employeeId": "EMP-003",
+      "leaveType": "Cuti Tahunan",
+      "startDate": "2026-08-10",
+      "endDate": "2026-08-12",
+      "totalDays": 3,
+      "reason": "Acara keluarga di kampung halaman",
+      "status": "Menunggu",
+      "currentApprovalLevel": 1,
+      "createdAt": "2026-08-01 09:30:00"
+    },
+    {
+      "id": "leave-2",
+      "employeeId": "EMP-005",
+      "leaveType": "Cuti Tahunan",
+      "startDate": "2026-07-15",
+      "endDate": "2026-07-16",
+      "totalDays": 2,
+      "reason": "Urusan pribadi",
+      "status": "Disetujui",
+      "currentApprovalLevel": 2,
+      "approverName": "Sarah Wijaya (HR)",
+      "createdAt": "2026-07-10 14:00:00"
+    }
+  ],
+  "permissionRequests": [
+    {
+      "id": "perm-1",
+      "employeeId": "EMP-004",
+      "permissionType": "Izin Terlambat",
+      "startDate": "2026-08-03",
+      "endDate": "2026-08-03",
+      "reason": "Kendaraan mogok di tol",
+      "status": "Disetujui",
+      "approverName": "Budi Santoso (Manager)",
+      "createdAt": "2026-08-03 08:05:00"
+    }
+  ],
+  "sickRequests": [
+    {
+      "id": "sick-1",
+      "employeeId": "EMP-006",
+      "startDate": "2026-08-03",
+      "endDate": "2026-08-03",
+      "diagnosis": "Demam & Flu tinggi",
+      "reason": "Istirahat dokter 1 hari",
+      "doctorNoteUrl": "https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&w=400&q=80",
+      "status": "Menunggu",
+      "createdAt": "2026-08-03 07:15:00"
+    }
+  ],
+  "businessTripRequests": [
+    {
+      "id": "trip-1",
+      "employeeId": "EMP-002",
+      "title": "Meeting Client & Branch Audit",
+      "location": "Cabang Bandung",
+      "startDate": "2026-08-05",
+      "endDate": "2026-08-06",
+      "departureTime": "07:00",
+      "returnTime": "18:00",
+      "purpose": "Inspeksi sistem IT dan rapat direksi cabang",
+      "vehicle": "Mobil Dinas / Kereta Whoosh",
+      "status": "Disetujui",
+      "approverName": "Super Administrator",
+      "createdAt": "2026-07-28 10:00:00"
+    }
+  ],
+  "overtimeRequests": [
+    {
+      "id": "ot-1",
+      "employeeId": "EMP-003",
+      "date": "2026-08-03",
+      "startTime": "17:00",
+      "endTime": "20:00",
+      "durationHours": 3,
+      "reason": "Deployment server dan pengujian modul absensi",
+      "taskDescription": "Maintenance database & penyiapan server release",
+      "status": "Menunggu",
+      "createdAt": "2026-08-03 16:30:00"
+    }
+  ],
+  "announcements": [
+    {
+      "id": "anc-1",
+      "title": "Pengumuman Libur Nasional Hari Kemerdekaan 17 Agustus",
+      "content": "Diberitahukan kepada seluruh karyawan bahwa operasional kantor akan diliburkan pada tanggal 17 Agustus 2026. Harap menyelesaikan tugas sebelum tanggal tersebut.",
+      "category": "Libur",
+      "targetType": "Semua",
+      "authorName": "HR Department",
+      "createdAt": "2026-08-01 10:00:00"
+    },
+    {
+      "id": "anc-2",
+      "title": "Penerapan Sistem Absensi GPS & Selfie Terbaru",
+      "content": "Mulai bulan ini, seluruh absensi masuk dan pulang wajib menggunakan foto selfie dan verifikasi lokasi GPS kantor yang telah ditentukan.",
+      "category": "Penting",
+      "targetType": "Semua",
+      "authorName": "Super Administrator",
+      "createdAt": "2026-07-25 08:30:00"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1",
+      "userId": "user-mgr-1",
+      "title": "Pengajuan Cuti Baru",
+      "message": "Ahmad Rizki mengajukan Cuti Tahunan selama 3 hari (10 - 12 Aug).",
+      "type": "Approval",
+      "isRead": false,
+      "createdAt": "2026-08-01 09:30:00"
+    },
+    {
+      "id": "notif-2",
+      "userId": "user-emp-1",
+      "title": "Pengumuman Baru",
+      "message": "Pengumuman Libur Nasional Hari Kemerdekaan telah diterbitkan.",
+      "type": "Announcement",
+      "isRead": true,
+      "createdAt": "2026-08-01 10:05:00"
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc-1",
+      "employeeId": "EMP-003",
+      "fileName": "KTP_Ahmad_Rizki.pdf",
+      "documentType": "KTP",
+      "fileSize": "1.2 MB",
+      "fileUrl": "#",
+      "uploadedAt": "2026-01-15 10:00:00"
+    },
+    {
+      "id": "doc-2",
+      "employeeId": "EMP-003",
+      "fileName": "Kontrak_Kerja_2026.pdf",
+      "documentType": "Kontrak Kerja",
+      "fileSize": "2.5 MB",
+      "fileUrl": "#",
+      "uploadedAt": "2026-01-10 11:30:00"
+    }
+  ],
+  "payroll": [
+    {
+      "id": "pay-1",
+      "employeeId": "EMP-003",
+      "month": 7,
+      "year": 2026,
+      "baseSalary": 10500000,
+      "transportAllowance": 800000,
+      "mealAllowance": 1000000,
+      "positionAllowance": 500000,
+      "overtimePay": 450000,
+      "bonus": 0,
+      "taxDeduction": 520000,
+      "bpjsDeduction": 210000,
+      "lateDeduction": 0,
+      "netSalary": 12020000,
+      "status": "Dibayar",
+      "paidAt": "2026-07-28 15:00:00"
+    },
+    {
+      "id": "pay-2",
+      "employeeId": "EMP-004",
+      "month": 7,
+      "year": 2026,
+      "baseSalary": 7500000,
+      "transportAllowance": 600000,
+      "mealAllowance": 800000,
+      "positionAllowance": 0,
+      "overtimePay": 0,
+      "bonus": 300000,
+      "taxDeduction": 310000,
+      "bpjsDeduction": 150000,
+      "lateDeduction": 50000,
+      "netSalary": 8690000,
+      "status": "Dibayar",
+      "paidAt": "2026-07-28 15:00:00"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "log-1",
+      "userId": "user-admin-1",
+      "userName": "Super Administrator",
+      "userRole": "SUPER_ADMIN",
+      "activity": "Inisialisasi Sistem Database & Seed Data",
+      "timestamp": "2026-08-03 02:19:09",
+      "ipAddress": "127.0.0.1",
+      "device": "System Engine",
+      "details": "Berhasil memuat data departemen, karyawan, lokasi GPS, dan kebijakan awal."
+    }
+  ],
+  "backups": [
+    {
+      "id": "bak-1",
+      "filename": "backup_db_2026_08_01.json",
+      "createdAt": "2026-08-01 23:59:00",
+      "size": "245 KB",
+      "createdBy": "System Automatic Cron"
+    }
+  ],
+  "settings": {
+    "companyName": "KSP KOPDIT SOLIDARITAS Sta. Maria Assumpta",
+    "companyLogo": "https://images.unsplash.com/photo-1560179707-f14e90ef3623?auto=format&fit=crop&w=120&q=80",
+    "companyAddress": "Jl. Assumpta, Kota Kupang, Nusa Tenggara Timur",
+    "companyEmail": "info@kopditsolidaritas.co.id",
+    "companyPhone": "+62 21 555-0199",
+    "timezone": "Asia/Jakarta (WIB)",
+    "dateFormat": "DD/MM/YYYY",
+    "defaultWorkStart": "08:00",
+    "defaultWorkEnd": "17:00",
+    "lateToleranceMinutes": 15,
+    "defaultGpsRadiusMeters": 200,
+    "requireSelfie": true,
+    "leaveQuotaDefault": 12,
+    "autoBackupEnabled": true,
+    "backupIntervalDays": 7,
+    "emailNotificationsEnabled": true,
+    "whatsappNotificationsEnabled": true
+  }
+}
